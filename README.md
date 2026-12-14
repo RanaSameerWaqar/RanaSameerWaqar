@@ -1,61 +1,174 @@
-![logo](https://github.com/RanaSameerWaqar/RanaSameerWaqar/blob/main/Github%20Banner.png)
 
-<h1 align="center">Hi 👋, I'm Rana Sameer Waqar</h1>
-<h3 align="center">MERN Stack Developer | Frontend Developer | HTML | CSS | JavaScript | Node.js | React</h3>
-
-<img align="right" alt="Coding" width="400" src="https://hackernoon.com/images/f2px36fy.gif">
-
-
-
-- 💼 I’m currently working on **Advance Learning Management System (University Final Year Project)**
-
-- 📚 I’m currently learning **MERN Stack**
-
-- 💻 All of my projects are available at [samdevworks.site](http://samdevworks.site)
-
-- 💡 Ask me about **MERN Stack Development**
-
-- 📧 Reach me at **ranasameerwaqar@gmail.com**
-
-- 📘 Know about my experiences at [samdevworks.site](http://samdevworks.site)
-
-- ✨ Fun fact: **When I'm not coding beautiful user interfaces or crafting seamless web experiences, you'll probably find me geeking out over the latest tech trends or planning creative content strategies for Sam Dev Works!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://x.com/ranasameerwaqar" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" /></a>
-  <a href="https://linkedin.com/in/rana-sameer-waqar" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="https://fb.com/samdevworksofficial" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-  <a href="https://instagram.com/samdevworksofficial" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:4F46E5&height=220&section=header&text=Rana%20Sameer%20Waqar&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Prime%20Vertex%20Studio&descSize=16&descAlignY=58" width="100%" alt="Profile Banner" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/> </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/> </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/> </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/> </a>
-  <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="40" height="40"/> </a>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="40" height="40"/> </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/> </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/> </a>
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40"/> </a>
-  <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="Framer" width="40" height="40"/> </a>
-  <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="GCP" width="40" height="40"/> </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/> </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/> </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40" height="40"/> </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/> </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="40" height="40"/> </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/> </a>
-  <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="Pug" width="40" height="40"/> </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/> </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/> </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="React Native" width="40" height="40"/> </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/> </a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="Vue.js" width="40" height="40"/> </a>
+<h3 align="center">
+  Software Developer | Full-Stack Development | AI & Automation
+</h3>
+
+<p align="center">
+  <a href="https://primevertexstudio.com/">
+    <img src="https://img.shields.io/badge/Website-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://linkedin.com/in/rana-sameer-waqar">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/ranasameerwaqar">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="mailto:ranasameerwaqar@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
+---
+
+## About Me
+
+I am a software developer focused on building scalable, reliable, and user-centric digital solutions. My areas of interest include full-stack development, Python, artificial intelligence, and business process automation.
+
+Through **Prime Vertex Studio**, I work on technology-driven solutions that combine software engineering, design, and innovation to address real-world business challenges.
+
+## Technical Expertise
+
+- Full-Stack Web Development
+- Python Development
+- Artificial Intelligence & Automation
+- REST API Development & Integration
+- Database Design & Management
+- Responsive Web Development
+- UI/UX Design
+
+---
+
+## Technology Stack
+
+**Programming Languages**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,cs,php" alt="Programming Languages" />
+</p>
+
+**Frontend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,vue,tailwind,bootstrap" alt="Frontend Development" />
+</p>
+
+**Backend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Backend Development" />
+</p>
+
+**Databases & Cloud**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,aws,gcp" alt="Databases and Cloud" />
+</p>
+
+**Development & Design Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development and Design Tools" />
+</p>
+
+---
+
+## Prime Vertex Studio
+
+Prime Vertex Studio is a software development and digital solutions studio focused on delivering modern, scalable, and business-oriented technology solutions.
+
+### Services
+
+- Custom Software Development
+- Artificial Intelligence & Automation
+- Full-Stack Web Development
+- Mobile Application Development
+- UI/UX Design
+- SEO & Digital Marketing
+- Social Media Management
+
+<p align="left">
+  <a href="https://primevertexstudio.com/">
+    <img src="https://img.shields.io/badge/Prime_Vertex_Studio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Prime Vertex Studio" />
+  </a>
+</p>
+
+---
+
+## Development Focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.icons8.com/fluency/48/source-code.png" width="40" alt="Software Engineering" />
+      <h3>Software Engineering</h3>
+      Scalable architecture, clean code, and reliable applications.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" width="40" alt="Artificial Intelligence" />
+      <h3>AI & Automation</h3>
+      Intelligent systems and business process optimization.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://img.icons8.com/fluency/48/web.png" width="40" alt="Full-Stack Development" />
+      <h3>Full-Stack Development</h3>
+      Modern interfaces and robust backend solutions.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.icons8.com/fluency/48/cloud.png" width="40" alt="Cloud and Integration" />
+      <h3>Cloud & Integration</h3>
+      API integrations, databases, and cloud technologies.
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Clean_Code-312E81?style=for-the-badge" alt="Clean Code" />
+  <img src="https://img.shields.io/badge/Scalability-312E81?style=for-the-badge" alt="Scalability" />
+  <img src="https://img.shields.io/badge/Performance-312E81?style=for-the-badge" alt="Performance" />
+  <img src="https://img.shields.io/badge/Innovation-312E81?style=for-the-badge" alt="Innovation" />
+</p>
+
+---
+
+## Contact
+
+Open to professional collaborations, software development projects, and business opportunities.
+
+<p align="left">
+  <a href="https://primevertexstudio.com/">
+    <img src="https://img.shields.io/badge/Website-4F46E5?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://linkedin.com/in/rana-sameer-waqar">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/ranasameerwaqar">
+    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="mailto:ranasameerwaqar@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">Prime Vertex Studio</h3>
+
+<p align="center">
+  <strong>Design. Innovate. Elevate.</strong>
+</p>
+
+<p align="center">
+  <a href="https://primevertexstudio.com/">
+    www.primevertexstudio.com
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:4F46E5&height=100&section=footer" width="100%" alt="Footer" />
+</p>
