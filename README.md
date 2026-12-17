@@ -151,7 +151,7 @@ Prime Vertex Studio is a software development and digital solutions studio focus
 <!-- REPOSITORY_STATS_START -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRanaSameerWaqar&query=%24.public_repos&label=Public%20Repositories&color=059669&style=for-the-badge" alt="Public repositories" />
+<img src="./assets/repository-overview.svg" width="100%" alt="Repository Overview" />
 </p>
 
 <!-- REPOSITORY_STATS_END -->
@@ -164,7 +164,13 @@ Prime Vertex Studio is a software development and digital solutions studio focus
 
 <!-- CONTRIBUTION_START -->
 
-[View GitHub contributions](https://github.com/RanaSameerWaqar)
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+<img src="./assets/github-snake.svg" width="100%" alt="Animated GitHub Contributions" />
+</picture>
+</p>
 
 <!-- CONTRIBUTION_END -->
 
