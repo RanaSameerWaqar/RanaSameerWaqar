@@ -146,20 +146,6 @@ Prime Vertex Studio is a software development and digital solutions studio focus
 
 ---
 
-## Repository Overview
-
-<!-- REPOSITORY_STATS_START -->
-
-<p align="center">
-<img src="./assets/repository-overview.svg" width="100%" alt="Repository Overview" />
-</p>
-
-<!-- REPOSITORY_STATS_END -->
-
-[Explore repositories](https://github.com/RanaSameerWaqar?tab=repositories)
-
----
-
 ## Development Activity
 
 <!-- CONTRIBUTION_START -->
