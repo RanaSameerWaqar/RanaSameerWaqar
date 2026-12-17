@@ -148,35 +148,25 @@ Prime Vertex Studio is a software development and digital solutions studio focus
 
 ## Repository Overview
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/repository-overview.svg" width="100%" alt="Total, Private and Public Repositories" />
-</p>
+<!-- REPOSITORY_STATS_START -->
 
 <p align="center">
-  <a href="https://github.com/RanaSameerWaqar?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Repositories-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
-  </a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRanaSameerWaqar&query=%24.public_repos&label=Public%20Repositories&color=059669&style=for-the-badge" alt="Public repositories" />
 </p>
+
+<!-- REPOSITORY_STATS_END -->
+
+[Explore repositories](https://github.com/RanaSameerWaqar?tab=repositories)
 
 ---
 
 ## Development Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RanaSameerWaqar&bg_color=0F172A&color=818CF8&line=6366F1&point=FFFFFF&area=true&area_color=4F46E5&hide_border=true&custom_title=Development%20Activity" width="100%" alt="Development Activity Graph" />
-</p>
+<!-- CONTRIBUTION_START -->
 
----
+[View GitHub contributions](https://github.com/RanaSameerWaqar)
 
-## Contribution Animation
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/github-snake.svg" width="100%" alt="GitHub Contribution Animation" />
-  </picture>
-</p>
+<!-- CONTRIBUTION_END -->
 
 ---
 
