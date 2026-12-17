@@ -1,4 +1,6 @@
 
+<!-- PROFILE BANNER -->
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:4F46E5&height=220&section=header&text=Rana%20Sameer%20Waqar&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Prime%20Vertex%20Studio&descSize=16&descAlignY=58" width="100%" alt="Profile Banner" />
 </p>
@@ -6,6 +8,14 @@
 <h3 align="center">
   Software Developer | Full-Stack Development | AI & Automation
 </h3>
+
+<!-- ANIMATED HEADLINE -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=Software+Engineering;Full-Stack+Development;Artificial+Intelligence+%26+Automation;Building+Scalable+Digital+Solutions;Design.+Innovate.+Elevate." alt="Animated Professional Headline" />
+</p>
+
+<!-- SOCIAL LINKS -->
 
 <p align="center">
   <a href="https://primevertexstudio.com/">
@@ -132,6 +142,40 @@ Prime Vertex Studio is a software development and digital solutions studio focus
   <img src="https://img.shields.io/badge/Scalability-312E81?style=for-the-badge" alt="Scalability" />
   <img src="https://img.shields.io/badge/Performance-312E81?style=for-the-badge" alt="Performance" />
   <img src="https://img.shields.io/badge/Innovation-312E81?style=for-the-badge" alt="Innovation" />
+</p>
+
+---
+
+## Repository Overview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/repository-overview.svg" width="100%" alt="Total, Private and Public Repositories" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/RanaSameerWaqar?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_Repositories-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  </a>
+</p>
+
+---
+
+## Development Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RanaSameerWaqar&bg_color=0F172A&color=818CF8&line=6366F1&point=FFFFFF&area=true&area_color=4F46E5&hide_border=true&custom_title=Development%20Activity" width="100%" alt="Development Activity Graph" />
+</p>
+
+---
+
+## Contribution Animation
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/RanaSameerWaqar/RanaSameerWaqar/output/github-snake.svg" width="100%" alt="GitHub Contribution Animation" />
+  </picture>
 </p>
 
 ---
