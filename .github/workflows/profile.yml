@@ -132,7 +132,7 @@ jobs:
                   public_count = public_profile["public_repos"]
 
           cards = [
-              ("TOTAL REPOSITORIES", total_count, "#818CF8"),
+              ("DEVELOPMENT FOCUS", "AI + Full Stack", "#818CF8"),
               ("PRIVATE REPOSITORIES", private_count, "#FBBF24"),
               ("PUBLIC REPOSITORIES", public_count, "#34D399")
           ]
@@ -153,7 +153,9 @@ jobs:
                     stroke-opacity="0.65"/>
 
               <circle cx="{center}" cy="108"
-                      r="6" fill="{color}"/>
+                      r="6" fill="{color}">
+                  <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+              </circle>
 
               <text x="{center}" y="163"
                     fill="#FFFFFF"
@@ -215,7 +217,7 @@ jobs:
                     fill="#94A3B8"
                     font-size="11"
                     text-anchor="middle">
-                GitHub Repository Metrics
+                Code. Automate. Innovate.
               </text>
 
             </g>
