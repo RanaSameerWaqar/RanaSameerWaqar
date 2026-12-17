@@ -28,7 +28,7 @@ jobs:
     steps:
 
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Create Assets Directory
         run: mkdir -p assets
@@ -69,9 +69,12 @@ jobs:
               ) as response:
                   return json.load(response)
 
+          public_headers = headers.copy()
+          headers.pop("Authorization", None)
           public_profile = fetch(
               f"https://api.github.com/users/{username}"
           )
+          headers.update(public_headers)
 
           public_count = public_profile["public_repos"]
           private_count = "Unavailable"
